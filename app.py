@@ -5,7 +5,6 @@ import time
 import os
 from sklearn.tree import DecisionTreeClassifier
 
-# Konfigurasi halaman
 st.set_page_config(
     page_title="Prediksi Keuangan Akhir Bulan Mahasiswa Kos",
     layout="centered"
@@ -25,7 +24,6 @@ URUTAN_KOLOM_MODEL = [
 
 @st.cache_resource
 def load_model():
-    # 1. Coba muat file .joblib dari Anggota 2 (Naila)
     for path in ["model_pohon_keputusan.joblib", "model_decision_tree.joblib"]:
         if os.path.exists(path):
             try:
@@ -33,8 +31,7 @@ def load_model():
             except Exception:
                 # Jika gagal karena perbedaan versi scikit-learn, lanjut ke penyesuaian otomatis
                 pass
-
-    # 2. Penyesuaian otomatis dari data berlabel.csv menggunakan parameter identik model Naila
+                
     if os.path.exists("data berlabel.csv"):
         df = pd.read_csv("data berlabel.csv")
         fitur = ["area", "sewa", "makan_hari", "biaya_makan", "nongkrong", "jarak", "transport", "internet", "laundry"]
@@ -187,8 +184,7 @@ if submitted:
         st.error(
             "File model_pohon_keputusan.joblib maupun data berlabel.csv tidak ditemukan di folder proyek."
         )
-
-    # Ringkasan indikator keuangan & efisiensi
+        
     estimasi_sisa = saku - total
     rasio_sisa = ((saku - total) / saku * 100) if saku > 0 else 0.0
     estimasi_makan_bulanan = makan_hari * biaya_makan * 30
