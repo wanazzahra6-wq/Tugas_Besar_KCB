@@ -1,6 +1,6 @@
 # Sistem Peringatan Dini Keuangan Akhir Bulan Mahasiswa Kos
 
-Aplikasi web interaktif berbasis **Streamlit** yang memprediksi kondisi keuangan akhir bulan mahasiswa kos ke dalam kategori **Aman**, **Waspada**, atau **Defisit** menggunakan model **Decision Tree**. Aplikasi ini dikembangkan sebagai luaran Tugas Besar Mata Kuliah Kecerdasan Buatan (ILK3107), Program Studi S1 Ilmu Komputer, Universitas Sumatera Utara.
+Aplikasi web interaktif berbasis **Streamlit** yang memprediksi kondisi keuangan akhir bulan mahasiswa kos ke dalam kategori **Aman**, **Waspada**, atau **Defisit** menggunakan model **Decision Tree**.
 
 ---
 
