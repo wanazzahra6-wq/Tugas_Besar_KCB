@@ -71,7 +71,7 @@ Tabel berikut dapat digunakan sebagai acuan pengujian aplikasi
 
 ## Anggota Kelompok
 
-* **Mella Vonia (251401005)** — eksplorasi data (EDA), dan pelabelan dataset.
-* **Naila Azzahra (251401026)** — Evaluasi *5-fold stratified cross-validation*, perbandingan *baseline*, dan analisis metrik.
-* **Rizqa Faiza Raihanah (251401074)** — *Preprocessing*, Pemodelan klasifikasi *Decision Tree* dan ekspor model terlatih.
-* **Wan Azzahra Putri Zalfi (251401092)** — Pengembangan antarmuka aplikasi *Streamlit*, penyusunan dependensi, dan dokumentasi teknis.
+* **Mella Vonia (251401005)** — Preprocessing, eksplorasi data, dan pelabelan.
+* **Naila Azzahra (251401026)** — Decision Tree.
+* **Rizqa Faiza Raihanah (251401074)** — Cross-validation, baseline, dan metrik.
+* **Wan Azzahra Putri Zalfi (251401092)** — Aplikasi Streamlit dan dokumentasi.
