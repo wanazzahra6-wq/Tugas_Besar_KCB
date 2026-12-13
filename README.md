@@ -9,6 +9,7 @@ Aplikasi web interaktif berbasis **Streamlit** yang memprediksi kondisi keuangan
 
 ```text
 Projek KCB/
+├── grafik EDA/
 ├── app.py                        # Kode utama antarmuka aplikasi Streamlit
 ├── model_decision_tree.joblib    # File model Decision Tree terlatih
 ├── requirements.txt              # Daftar pustaka Python yang diperlukan
