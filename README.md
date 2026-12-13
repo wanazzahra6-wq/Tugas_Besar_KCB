@@ -6,7 +6,6 @@ Aplikasi web interaktif berbasis **Streamlit** yang memprediksi kondisi keuangan
 
 ## Struktur Folder Proyek
 
-Pastikan seluruh file berikut berada di dalam satu folder yang sama sebelum menjalankan aplikasi:
 
 ```text
 Projek KCB/
@@ -20,7 +19,7 @@ Projek KCB/
 
 ## Petunjuk Instalasi dan Menjalankan Aplikasi
 
-1. **Siapkan Lingkungan Python**
+1. **Siapkan Python**
    Pastikan **Python 3.9 atau versi lebih baru** sudah terpasang di perangkat.
 
 2. **Buka Terminal pada Folder Proyek**
